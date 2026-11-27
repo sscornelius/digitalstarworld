@@ -11,8 +11,8 @@ metadata:
 
   </Tab>
 
-  <Tab title="Tab 2">
-    <Recipe  />
+  <Tab title="Tab 2"> 
+    <Recipe  /> 
 
 
   </Tab>
