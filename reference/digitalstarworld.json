@@ -1,0 +1,47 @@
+{
+  "openapi": "3.0.0",
+  "info": {
+    "version": "1.0.0",
+    "title": "digitalstarworld"
+  },
+  "servers": [
+    {
+      "url": "https://digitalstarworldspace.org"
+    }
+  ],
+  "tags": [],
+  "paths": {
+    "/new-endpoint": {
+      "get": {
+        "summary": "New Endpoint",
+        "description": "This is your first endpoint! Edit this page to start documenting your API.",
+        "operationId": "get_new-endpoint",
+        "responses": {
+          "200": {
+            "description": "Successful response"
+          }
+        }
+      }
+    }
+  },
+  "components": {
+    "securitySchemes": {
+      "digitalstar": {
+        "type": "apiKey",
+        "in": "header",
+        "name": "digital",
+        "description": "."
+      }
+    }
+  },
+  "x-readme": {
+    "explorer-enabled": true,
+    "proxy-enabled": true,
+    "status-url": "https://digitalstarworldspace.org"
+  },
+  "security": [
+    {
+      "digitalstar": []
+    }
+  ]
+}
