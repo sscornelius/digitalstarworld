@@ -13,7 +13,7 @@
   "paths": {
     "/new-endpoint": {
       "get": {
-        "summary": "New Endpoint",
+        "summary": "New Endpoint ",
         "description": "This is your first endpoint! Edit this page to start documenting your API.",
         "operationId": "get_new-endpoint",
         "responses": {
